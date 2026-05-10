@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>后台编辑器 - 爬虫与数据采集</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <h2>📝 文章管理</h2>
+      <button id="new-post-btn" class="btn-primary">+ 新建</button>
+    </div>
+    <div id="post-list"></div>
+    <div class="sidebar-footer">
+      <button id="publish-btn" class="btn-publish">🚀 发布到 GitHub</button>
+    </div>
+  </aside>
+  <button id="sidebar-toggle" title="切换侧栏">◀</button>
+
+  <main id="editor-panel">
+    <div class="editor-header">
+      <input id="post-title" type="text" placeholder="文章标题">
+      <input id="post-slug" type="hidden">
+      <div class="meta-fields">
+        <input id="post-description" type="text" placeholder="文章简介（可选）">
+        <input id="post-date" type="text" placeholder="日期 (如 May 10 2026)">
+      </div>
+    </div>
+
+    <div class="editor-split">
+      <div class="editor-left">
+        <div id="editor-toolbar">
+          <button data-cmd="bold" title="加粗"><strong>B</strong></button>
+          <button data-cmd="italic" title="斜体"><em>I</em></button>
+          <button data-cmd="heading" title="标题">H</button>
+          <span class="sep"></span>
+          <button data-cmd="quote" title="引用">❝</button>
+          <button data-cmd="ul" title="无序列表">•</button>
+          <button data-cmd="ol" title="有序列表">1.</button>
+          <span class="sep"></span>
+          <button data-cmd="link" title="链接">🔗</button>
+          <button data-cmd="image" title="插入图片">🖼</button>
+          <button data-cmd="code" title="代码块">&lt;/&gt;</button>
+          <span class="sep"></span>
+          <button data-cmd="hr" title="分割线">—</button>
+        </div>
+        <textarea id="editor-textarea" placeholder="在此撰写文章内容..."></textarea>
+      </div>
+      <div class="editor-right">
+        <div class="preview-header">预览</div>
+        <div id="preview"></div>
+      </div>
+    </div>
+
+    <div class="editor-footer">
+      <div>
+        <span id="save-status"></span>
+        <button id="delete-btn" class="btn-danger hidden">🗑 删除</button>
+      </div>
+      <button id="save-btn" class="btn-primary">💾 保存</button>
+    </div>
+
+    <div id="ai-section">
+      <div class="ai-header" id="ai-header">
+        <span>🤖 AI 辅助写作</span>
+        <span class="ai-toggle">▲</span>
+      </div>
+      <div class="ai-body" id="ai-body">
+        <textarea id="ai-prompt" placeholder="输入你想让 AI 写的内容，比如：写一篇介绍 Scrapy 爬虫框架的文章，500字左右，面向零基础读者..."></textarea>
+        <div class="ai-actions">
+          <span id="ai-status"></span>
+          <button id="ai-write-btn" class="btn-primary">✨ AI帮你写</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div id="publish-modal" class="modal hidden">
+  <div class="modal-content">
+    <h3>发布到 GitHub</h3>
+    <input id="commit-message" type="text" placeholder="提交信息（可选）" value="update: content">
+    <div class="modal-actions">
+      <button id="cancel-publish-btn" class="btn-secondary">取消</button>
+      <button id="confirm-publish-btn" class="btn-publish">确认发布</button>
+    </div>
+    <pre id="publish-result" class="hidden"></pre>
+  </div>
+</div>
+
+<div id="delete-modal" class="modal hidden">
+  <div class="modal-content">
+    <h3>确认删除</h3>
+    <p id="delete-confirm-text">确定要删除这篇文章吗？此操作不可撤销。</p>
+    <div class="modal-actions">
+      <button id="cancel-delete-btn" class="btn-secondary">取消</button>
+      <button id="confirm-delete-btn" class="btn-danger">确认删除</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.7/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.4/purify.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

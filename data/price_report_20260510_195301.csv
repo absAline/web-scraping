@@ -1,0 +1,5 @@
+product_name,price,currency,platform,url,timestamp
+蓝牙耳机 - 商品1,15.49,CNY,ExampleShop,https://httpbin.org/html,2026-05-10T19:52:59.910541
+蓝牙耳机 - 型号1,24.89,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:53:01.511538
+蓝牙耳机 - 型号2,32.49,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:53:01.511547
+蓝牙耳机 - 型号3,45.59,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:53:01.511549

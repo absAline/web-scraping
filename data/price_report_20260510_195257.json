@@ -1,0 +1,34 @@
+[
+  {
+    "product_name": "机械键盘 - 商品1",
+    "price": 10.09,
+    "currency": "CNY",
+    "platform": "ExampleShop",
+    "url": "https://httpbin.org/html",
+    "timestamp": "2026-05-10T19:52:56.259532"
+  },
+  {
+    "product_name": "机械键盘 - 型号1",
+    "price": 26.49,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:57.619109"
+  },
+  {
+    "product_name": "机械键盘 - 型号2",
+    "price": 34.69,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:57.619122"
+  },
+  {
+    "product_name": "机械键盘 - 型号3",
+    "price": 40.69,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:57.619125"
+  }
+]

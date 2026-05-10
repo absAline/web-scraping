@@ -1,0 +1,5 @@
+product_name,price,currency,platform,url,timestamp
+机械键盘 - 商品1,10.09,CNY,ExampleShop,https://httpbin.org/html,2026-05-10T19:52:56.259532
+机械键盘 - 型号1,26.49,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:57.619109
+机械键盘 - 型号2,34.69,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:57.619122
+机械键盘 - 型号3,40.69,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:57.619125

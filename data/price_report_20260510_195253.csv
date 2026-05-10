@@ -1,0 +1,5 @@
+product_name,price,currency,platform,url,timestamp
+笔记本电脑 - 商品1,13.99,CNY,ExampleShop,https://httpbin.org/html,2026-05-10T19:52:49.839031
+笔记本电脑 - 型号1,29.69,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:53.740041
+笔记本电脑 - 型号2,32.29,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:53.740060
+笔记本电脑 - 型号3,37.29,CNY,AnotherShop,https://quotes.toscrape.com/,2026-05-10T19:52:53.740065

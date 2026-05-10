@@ -1,0 +1,34 @@
+[
+  {
+    "product_name": "笔记本电脑 - 商品1",
+    "price": 13.99,
+    "currency": "CNY",
+    "platform": "ExampleShop",
+    "url": "https://httpbin.org/html",
+    "timestamp": "2026-05-10T19:52:49.839031"
+  },
+  {
+    "product_name": "笔记本电脑 - 型号1",
+    "price": 29.69,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:53.740041"
+  },
+  {
+    "product_name": "笔记本电脑 - 型号2",
+    "price": 32.29,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:53.740060"
+  },
+  {
+    "product_name": "笔记本电脑 - 型号3",
+    "price": 37.29,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:52:53.740065"
+  }
+]

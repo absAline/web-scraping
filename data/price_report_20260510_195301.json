@@ -1,0 +1,34 @@
+[
+  {
+    "product_name": "蓝牙耳机 - 商品1",
+    "price": 15.49,
+    "currency": "CNY",
+    "platform": "ExampleShop",
+    "url": "https://httpbin.org/html",
+    "timestamp": "2026-05-10T19:52:59.910541"
+  },
+  {
+    "product_name": "蓝牙耳机 - 型号1",
+    "price": 24.89,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:53:01.511538"
+  },
+  {
+    "product_name": "蓝牙耳机 - 型号2",
+    "price": 32.49,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:53:01.511547"
+  },
+  {
+    "product_name": "蓝牙耳机 - 型号3",
+    "price": 45.59,
+    "currency": "CNY",
+    "platform": "AnotherShop",
+    "url": "https://quotes.toscrape.com/",
+    "timestamp": "2026-05-10T19:53:01.511549"
+  }
+]
